@@ -1,0 +1,37 @@
+[
+  {
+    "numeroCracha": 1001,
+    "nome": "Ana",
+    "sobrenome": "Pereira",
+    "email": "ana.pereira@empresa.com",
+    "is_gestor": false
+  },
+  {
+    "numeroCracha": 1002,
+    "nome": "Carlos",
+    "sobrenome": "Silva",
+    "email": "carlos.silva@empresa.com",
+    "is_gestor": true
+  },
+  {
+    "numeroCracha": 1003,
+    "nome": "Juliana",
+    "sobrenome": "Santos",
+    "email": "juliana.santos@empresa.com",
+    "is_gestor": false
+  },
+  {
+    "numeroCracha": 1004,
+    "nome": "Marcos",
+    "sobrenome": "Oliveira",
+    "email": "marcos.oliveira@empresa.com",
+    "is_gestor": true
+  },
+  {
+    "numeroCracha": 1005,
+    "nome": "Beatriz",
+    "sobrenome": "Costa",
+    "email": "beatriz.costa@empresa.com",
+    "is_gestor": false
+  }
+]
